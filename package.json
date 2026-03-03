@@ -1,0 +1,30 @@
+{
+  "name": "fso",
+  "version": "1.0.0",
+  "main": "index.js",
+  "scripts": {
+    "test": "cypress run",
+    "test:headed": "cypress run --headed",
+    "test:chrome": "cypress run --browser chrome",
+    "test:firefox": "cypress run --browser firefox",
+    "test:edge": "cypress run --browser edge",
+    "test:smoke": "cypress run --env tags=@smoke",
+    "test:login": "cypress run --spec 'cypress/e2e/features/login.feature'",
+    "test:dashboard": "cypress run --spec 'cypress/e2e/features/dashboard.feature'",
+    "test:terminals": "cypress run --spec 'cypress/e2e/features/terminals.feature'",
+    "test:navigation": "cypress run --spec 'cypress/e2e/features/navigation.feature'",
+    "cy:open": "cypress open",
+    "cy:verify": "cypress verify",
+    "test:parallel": "cypress run --parallel",
+    "test:record": "cypress run --record --key YOUR_RECORD_KEY"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "description": "",
+  "devDependencies": {
+    "@badeball/cypress-cucumber-preprocessor": "^24.0.1",
+    "@bahmutov/cypress-esbuild-preprocessor": "^2.2.8",
+    "cypress": "^15.11.0"
+  }
+}
